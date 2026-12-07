@@ -2,8 +2,6 @@
 
 Built a machine learning pipeline to detect fraudulent credit card transactions from a heavily imbalanced dataset — only 0.17% of transactions are actual fraud.
 
-**Live demo:** _coming soon_
-
 ![App demo](demo.gif)
 
 ---
@@ -53,8 +51,8 @@ Built a Streamlit app to make the model actually usable:
 To run it locally:
 
 ```bash
-git clone <your-repo-url>
-cd fraud-detection
+git clone https://github.com/rajen05/Ai-Powered-Fraud-Detection-System.git
+cd Ai-Powered-Fraud-Detection-System
 
 python3 -m venv venv
 source venv/bin/activate
